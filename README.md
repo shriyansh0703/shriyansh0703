@@ -1,48 +1,46 @@
 <h1 align="center">Hi there, I'm Shriyansh Goel 👋</h1>
 
-<h3 align="center">Backend Engineer | Node.js, Express & Python | API Architecture</h3>
+<h3 align="center">Machine Learning & Web Development | React, Python & TensorFlow</h3>
 
 <p align="center">
-  I am a backend-focused developer currently studying at JSS Academy of Technical Education. I specialize in architecting scalable server-side applications, building secure APIs, and integrating complex data pipelines. 
+  I am a Computer Science undergraduate specializing in building intelligent systems and scalable web-based applications. I am proficient in developing end-to-end ML pipelines, optimizing models, and translating complex data structures into intuitive full-stack solutions.
 </p>
 
 ---
 
 ### 🚀 What I'm Doing
-- 💻 Building high-throughput backend systems using **Node.js, Express, and MongoDB**.
-- 📈 Developing algorithmic systems, including automated Python-based trading architecture.
-- 🤖 Exploring AI and LLM Engineering integrations for data-driven applications.
-- 🧠 Documenting and applying mnemonic storytelling techniques to master complex computer science algorithms.
+- 🧠 **AI Mock Interview Platform:** Designing a full-stack web application with interactive QA modules to simulate real interview scenarios.
+- 🐈 **Deep Learning Models:** Building an Animal Name Predictor using CNNs for multi-class image classification. 
+- 🚌 **Predictive Systems:** Developing a DTC Bus Scheduler Platform using backend architectures and machine learning to optimize transport data.
+- 🌟 **Open Source Leadership:** Serving as a Campus Ambassador for GirlScript Summer of Code 2025 to promote collaborative development.
 
 ### 🏆 Milestones & Achievements
-- **Certifications:** Postman API Fundamentals Student Expert.
-- **Hackathons & Competitions:**
-  - Qualified for the Offline Final Round at **DevHeat Hackathon** (IIIT Surat).
-  - Technical Track participant in **Flipkart GRiD 6.0**.
-  - Contributor at **Social Summer of Code** & participant in **BlockTrain Hackathon**.
-- **Leadership:** Active coordinator and documenter for institutional literary society events and mock parliaments.
+- **Hackathons:** Finalist at the IIIT Surat DevHeat Hackathon 2025 among competitive national-level teams.
+- **Mentorship:** Successfully completed the Machine Learning Mentorship Program (Teachnook & Btech Walleh, Summer 2024).
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & Frameworks:**<br>
+**Languages:**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Databases & Infrastructure:**<br>
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
+**Frameworks:**<br>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
----
+**Machine Learning & Libraries:**<br>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shriyansh0703&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shriyansh0703&theme=radical&hide_border=true" width="48%" />
-</div>
+**Core Concepts:** Machine Learning, Deep Learning (CNNs, RNNs), Data Structures & Algorithms, DBMS, OOPS, Data Preprocessing.
 
 <br>
 
